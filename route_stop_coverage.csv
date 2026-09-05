@@ -1,0 +1,87 @@
+route_type,route_short_name,route_long_name,unique_stops
+3,3,Martin Luther King Jr Drive,191
+3,165,Fairburn Road / Camp Creek Parkway,184
+3,15,Clifton Road / Candler Road,180
+3,114,Columbia Dr / Snapfinger Woods Dr,178
+3,121,Memorial Drive OTP / Pleasantdale,177
+3,11,Defoor Avenue / Virginia Highland,176
+3,125,Clarkston / Embry Hills,173
+3,193,Morrow / Jonesboro,172
+3,75,Lawrenceville Highway,163
+3,22,Glenwood,161
+3,10,AUC / Hollywood Road,159
+3,7,Boulevard / McDonough Boulevard,158
+3,74,Flat Shoals Road,156
+3,89,Old National Highway,152
+3,118,Rockbridge Road,146
+3,14,Blandtown / Hightower Road,145
+3,32,Bouldercrest Road,140
+3,2,Donald Lee Hollowell/Ponce de Leon,139
+3,180,Roosevelt Highway,136
+3,115,Covington Highway,136
+3,80,Headland Drive / Sandtown,129
+3,116,Redan Road,129
+3,55,Jonesboro Road,126
+3,23,Peachtree Road / Buckhead,126
+3,26,James Jackson Pkwy / Perry Blvd,126
+3,21,Memorial Drive ITP,124
+3,191,Riverdale / ATL Intl Terminal,119
+3,87,Roswell Road / Dunwoody,119
+3,71,Cascade Road,119
+3,34,2nd Avenue / Clifton Springs Road,116
+3,51,Joseph E. Boone / Ralph McGill,115
+3,109,Peachcrest Road / Columbia Drive,113
+3,111,South Hairston Rd/Wesley Chapel Rd,111
+3,81,Venetian Hills,109
+3,66,Brownlee Road / Harbin Road,101
+3,194,Conley Road / Mount Zion,99
+3,5,Piedmont Rd / Sandy Springs,98
+3,192,Old Dixie / Tara Blvd,97
+3,117,Stone Mountain / Panola Road,97
+3,96,Dogwood Drive / Virginia Avenue,95
+3,185,Alpharetta,95
+3,189,Scofield Road / Creel Road,94
+3,73,Fulton Industrial Boulevard,94
+3,17,Clairmont Rd / North Druid Hills Rd,92
+3,140,North Point Parkway,91
+3,195,Forest Parkway,89
+3,12,Howell Mill Road,87
+3,48,I-85 Access Road / North Brookhaven,87
+3,197,Battle Creek Road,87
+3,120,East Ponce De Leon Avenue,86
+3,88,Dunwoody Village / Georgetown,85
+3,39,Buford Highway,84
+3,49,McDonough Boulevard / Hill Street,82
+3,83,Campbellton Road,82
+3,196,Upper Riverdale,79
+3,84,Washington/Camp Creek Marketplace,77
+3,4,Moreland Avenue,76
+3,85,Roswell,76
+3,119,Hairston Road,76
+3,79,Sylvan Road / Hapeville,76
+3,42,McDaniel Street / Pryor Road,74
+3,20,South DeKalb / Downtown Atlanta,73
+3,1,Joseph E. Lowery Blvd / 17th St,67
+3,104,Winters Chapel Road,66
+3,132,Tilly Mill Road,65
+3,95,Metropolitan Parkway,59
+3,198,Southlake Parkway,59
+3,68,Donnelly Avenue / Beecher,59
+3,78,Cleveland Avenue,55
+3,52,Marietta Road,50
+3,178,Mount Zion Road,46
+3,162,Stanton Road / Alison Court,45
+3,800,Lovejoy,44
+3,182,South Fulton Parkway,43
+3,46,I-85 Access Road / Briarwood,42
+3,184,Buffington Road,41
+3,128,Valley Brook Road,39
+1,RED,RED,38
+1,GOLD,GOLD,36
+1,BLUE,BLUE,30
+3,187,Godby Road / Sullivan Road,29
+3,127,Winn Way,23
+3,67,Peyton Place,19
+1,GREEN,GREEN,18
+3,A,Rapid A Line,14
+0,ATLSC,Atlanta Streetcar,12

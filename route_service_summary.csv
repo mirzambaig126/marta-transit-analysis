@@ -1,0 +1,87 @@
+route_type,route_short_name,route_long_name,scheduled_trips,scheduled_activities,avg_stops_per_trip
+3,165,Fairburn Road / Camp Creek Parkway,482,44826,93.0
+3,114,Columbia Dr / Snapfinger Woods Dr,457,41590,91.00656455142231
+3,15,Clifton Road / Candler Road,890,80980,90.98876404494382
+3,11,Defoor Avenue / Virginia Highland,457,40673,89.0
+3,125,Clarkston / Embry Hills,475,41560,87.49473684210527
+3,75,Lawrenceville Highway,474,39120,82.53164556962025
+3,74,Flat Shoals Road,350,28880,82.51428571428572
+3,22,Glenwood,453,36957,81.58278145695364
+3,10,AUC / Hollywood Road,464,37349,80.49353448275862
+3,7,Boulevard / McDonough Boulevard,475,38010,80.02105263157895
+3,14,Blandtown / Hightower Road,460,34040,74.0
+3,118,Rockbridge Road,457,33593,73.50765864332604
+3,32,Bouldercrest Road,354,25158,71.0677966101695
+3,3,Martin Luther King Jr Drive,457,31988,69.99562363238512
+3,115,Covington Highway,702,48450,69.01709401709402
+3,193,Morrow / Jonesboro,367,25148,68.52316076294278
+3,116,Redan Road,458,30228,66.0
+3,80,Headland Drive / Sandtown,240,15720,65.5
+3,55,Jonesboro Road,472,30208,64.0
+3,21,Memorial Drive ITP,450,28386,63.08
+3,191,Riverdale / ATL Intl Terminal,270,16670,61.74074074074074
+3,180,Roosevelt Highway,453,27640,61.015452538631344
+3,87,Roswell Road / Dunwoody,470,28670,61.0
+3,34,2nd Avenue / Clifton Springs Road,348,20532,59.0
+3,51,Joseph E. Boone / Ralph McGill,719,42074,58.51738525730181
+3,23,Peachtree Road / Buckhead,700,40950,58.5
+3,121,Memorial Drive OTP / Pleasantdale,890,51364,57.7123595505618
+3,109,Peachcrest Road / Columbia Drive,463,26610,57.47300215982721
+3,111,South Hairston Rd/Wesley Chapel Rd,343,19397,56.55102040816327
+3,26,James Jackson Pkwy / Perry Blvd,472,26552,56.25423728813559
+3,81,Venetian Hills,348,19314,55.5
+3,2,Donald Lee Hollowell/Ponce de Leon,1286,66431,51.657076205287716
+3,66,Brownlee Road / Harbin Road,319,16431,51.507836990595614
+3,194,Conley Road / Mount Zion,338,17069,50.5
+3,5,Piedmont Rd / Sandy Springs,703,35151,50.001422475106686
+3,117,Stone Mountain / Panola Road,446,22300,50.0
+3,192,Old Dixie / Tara Blvd,234,11584,49.504273504273506
+3,185,Alpharetta,338,16562,49.0
+3,96,Dogwood Drive / Virginia Avenue,709,34386,48.499294781382225
+3,73,Fulton Industrial Boulevard,907,43554,48.01984564498346
+3,189,Scofield Road / Creel Road,240,11520,48.0
+3,17,Clairmont Rd / North Druid Hills Rd,469,22279,47.50319829424307
+3,88,Dunwoody Village / Georgetown,240,11280,47.0
+3,89,Old National Highway,937,42988,45.878335112059766
+3,71,Cascade Road,713,32625,45.757363253856944
+3,195,Forest Parkway,224,10171,45.40625
+3,197,Battle Creek Road,228,10260,45.0
+3,800,Lovejoy,60,2700,45.0
+3,12,Howell Mill Road,458,20381,44.5
+3,48,I-85 Access Road / North Brookhaven,229,10079,44.01310043668122
+3,120,East Ponce De Leon Avenue,486,21144,43.50617283950617
+3,39,Buford Highway,906,38495,42.48896247240618
+3,83,Campbellton Road,927,38935,42.001078748651565
+3,49,McDonough Boulevard / Hill Street,658,27632,41.993920972644375
+3,196,Upper Riverdale,470,18898,40.208510638297874
+3,84,Washington/Camp Creek Marketplace,888,35091,39.516891891891895
+3,4,Moreland Avenue,469,18295,39.008528784648185
+3,79,Sylvan Road / Hapeville,445,17357,39.00449438202247
+3,85,Roswell,338,13182,39.0
+3,119,Hairston Road,456,17784,39.0
+3,140,North Point Parkway,668,26051,38.99850299401198
+3,104,Winters Chapel Road,348,13224,38.0
+3,42,McDaniel Street / Pryor Road,475,18035,37.96842105263158
+3,1,Joseph E. Lowery Blvd / 17th St,686,23667,34.5
+3,132,Tilly Mill Road,234,7854,33.56410256410256
+3,95,Metropolitan Parkway,856,26133,30.529205607476637
+3,68,Donnelly Avenue / Beecher,228,6954,30.5
+3,198,Southlake Parkway,228,6954,30.5
+3,187,Godby Road / Sullivan Road,366,10980,30.0
+3,20,South DeKalb / Downtown Atlanta,827,23790,28.766626360338574
+3,78,Cleveland Avenue,908,25903,28.527533039647576
+3,52,Marietta Road,228,5928,26.0
+3,182,South Fulton Parkway,235,5650,24.04255319148936
+3,178,Mount Zion Road,458,10992,24.0
+3,162,Stanton Road / Alison Court,692,16262,23.5
+3,46,I-85 Access Road / Briarwood,326,7172,22.0
+3,184,Buffington Road,474,10201,21.5210970464135
+3,128,Valley Brook Road,253,5174,20.450592885375492
+3,67,Peyton Place,157,3140,20.0
+1,RED,RED,1112,20751,18.660971223021583
+1,GOLD,GOLD,1110,19980,18.0
+1,BLUE,BLUE,1292,19184,14.84829721362229
+3,127,Winn Way,258,3225,12.5
+3,A,Rapid A Line,1130,9040,8.0
+0,ATLSC,Atlanta Streetcar,708,4944,6.983050847457627
+1,GREEN,GREEN,1119,7729,6.907059874888293
