@@ -131,3 +131,4 @@ Dashboard file included in this repository:
 
 A Tableau Public link can be added here after publishing.
 https://public.tableau.com/app/profile/mirza.baig4819/viz/marta_transit_dashboard/MARTADashboard?publish=yes
+<img width="1876" height="781" alt="Screenshot 2026-09-05 at 2 47 07 PM" src="https://github.com/user-attachments/assets/9dcdccf4-1f12-4326-b4f3-2576791745c9" />
