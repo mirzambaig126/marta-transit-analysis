@@ -130,3 +130,4 @@ Dashboard file included in this repository:
 `marta_transit_dashboard.twbx`
 
 A Tableau Public link can be added here after publishing.
+https://public.tableau.com/app/profile/mirza.baig4819/viz/marta_transit_dashboard/MARTADashboard?publish=yes
