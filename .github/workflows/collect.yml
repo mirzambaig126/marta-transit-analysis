@@ -26,7 +26,7 @@ jobs:
       - run: pip install requests gtfs-realtime-bindings
       - name: Take snapshots
         env:
-          SNAPSHOTS: ${{ inputs.snapshots || '12' }}
+          SNAPSHOTS: ${{ inputs.snapshots || '48' }}
         run: |
           mkdir -p Data live_data
           for i in $(seq 1 "$SNAPSHOTS"); do
