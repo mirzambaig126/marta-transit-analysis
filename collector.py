@@ -16,7 +16,6 @@ db.execute("""
         stop_id TEXT,
         scheduled_time INTEGER,
         expected_time INTEGER,
-        delay_seconds INTEGER
         delay_seconds INTEGER,
         stop_sequence INTEGER
     )
