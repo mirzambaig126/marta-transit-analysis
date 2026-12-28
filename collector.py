@@ -17,6 +17,8 @@ db.execute("""
         scheduled_time INTEGER,
         expected_time INTEGER,
         delay_seconds INTEGER
+        delay_seconds INTEGER,
+        stop_sequence INTEGER
     )
 """)
 
@@ -45,9 +47,9 @@ for entity in feed.entity:
 
     delay = event.time - event.scheduled_time
     db.execute(
-        "INSERT INTO delays VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+         "INSERT INTO delays VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
         (now, trip.trip.trip_id, trip.trip.start_date, trip.trip.route_id,
-         stop.stop_id, event.scheduled_time, event.time, delay)
+        stop.stop_id, event.scheduled_time, event.time, delay, stop.stop_sequence)
     )
     saved += 1
 
